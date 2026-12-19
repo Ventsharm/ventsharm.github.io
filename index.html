@@ -16,6 +16,11 @@ main{max-width:760px;margin:0 auto;padding:24px 16px 40px}
 .card{background:#fff;border:1.5px solid rgba(141,99,255,.28);border-radius:24px;padding:18px 16px;margin:14px 0;box-shadow:0 4px 14px rgba(0,0,0,.06)}
 .card-main{text-decoration:none;color:inherit;display:block}
 .card-main strong{display:block;font-size:18px;margin-bottom:6px}
+.card-main .card-heading{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.category{margin-left:auto;padding:5px 14px;border-radius:999px;font-size:15px;line-height:1.3;color:#412f62}
+.shop{background:linear-gradient(115deg,#ffd9ea,#ffe6cc)}
+.blog{background:linear-gradient(115deg,#e2d6ff,#ffdbf2)}
+.forum{background:linear-gradient(115deg,#ccf6e8,#d6e6ff)}
 .card-main small{display:block;color:#666;font-size:15px}
 .open-app{display:block;margin-top:8px;font-size:13px;font-weight:700;color:#7a58ea}
 
@@ -41,7 +46,7 @@ footer{text-align:center;margin-top:24px;color:#777;font-size:13px}
 <!-- PrettyUs -->
 <div class="card">
 <a class="card-main" href="https://play.google.com/store/apps/details?id=uk.co.prettyus.www.twa">
-<strong>PrettyUs 💄</strong>
+<strong class="card-heading">PrettyUs <span class="category shop">Shop</span></strong>
 <small>My Avon journey – products, offers, and becoming a representative</small>
 <span class="open-app">Open app →</span>
 </a>
@@ -50,13 +55,12 @@ footer{text-align:center;margin-top:24px;color:#777;font-size:13px}
 </div>
 </div>
 
-<div class="section-divider">Blogs</div>
 
 
 <!-- Ventsharm Blogs -->
 <div class="card">
 <a class="card-main" href="https://play.google.com/store/apps/details?id=com.socialcreator.www.twa">
-<strong>Ventsharm Blogs</strong>
+<strong class="card-heading">Ventsharm Blogs <span class="category blog">Blog</span></strong>
 <small>Sharing stories, ideas, and the projects I bring to life</small>
 <span class="open-app">Open app →</span>
 </a>
@@ -67,7 +71,7 @@ footer{text-align:center;margin-top:24px;color:#777;font-size:13px}
 <!-- Beebopper -->
 <div class="card">
 <a class="card-main" href="https://play.google.com/store/apps/details?id=uk.co.beebopper.www.twa">
-<strong>Beebopper</strong>
+<strong class="card-heading">Beebopper <span class="category forum">Forum</span></strong>
 <small>A space to share ideas, blogs, and connect with others</small>
 <span class="open-app">Open app →</span>
 </a>
